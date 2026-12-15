@@ -1,0 +1,27 @@
+card,first_author,year,subject,unit,time,method,check_kind,check_detail,language,replies
+R01,Hoang,2026,"skin, hair and nail concerns",posts,none,qualitative content analysis,none,,English,no
+R02,Plenn,2025,experience with semaglutide 2.4 mg,posts,none,"inductive coding, codebook",partial,codebook validated by a physician,not reported,no
+R03,Bartal,2026,"side effects, risk monitoring","posts + comments, users",over time,"entity extraction, network, LLM labels",partial,one LLM step: 200 labels,English,no
+R04,Attar-Olyaee,2025,cancer risk concerns,posts + comments,none,GPT-4 extraction,partial,100 entries annotated by 2 experts,English,no
+R05,Liu,2026,oral vs injectable,posts,over time,codebook applied by Claude Opus 5,measured,"2 researchers and the model, kappa 0.79–0.94",English,no
+R06,Arillotta,2024,"substance use, compulsive behaviour, libido",threads + comments,none,"manual coding, AI-assisted themes (ChatGPT 3.5)",partial,"2 researchers, disagreements discussed",English,no
+R08,Brown,2026,side effects by drug,posts,events,Claude Sonnet 4.6 tagging,partial,comparison with clinical trials,not reported,no
+R09,Merhi,2025,fertility,posts + comments,none,sentiment (VADER),none,,English,no
+R10,Arillotta,2023,mental health,comments,none,AI-assisted themes (ChatGPT 3.5),partial,human supervision of the AI,not reported,no
+R11,Cox,2026,"weight trainers, retatrutide",posts,none,"netnography, thematic analysis",partial,authors checked each other's coding,not reported,no
+R12,Fong,2024,main topics of Ozempic forums,posts,over time,topic model (BERTopic),none,,English,no
+R14,del Carmen,2026,surgery vs medication,posts + comments,none,"sentiment, topic model (LDA), classifier",partial,100 posts labelled by hand,not reported,no
+R15,Kouzy,2024,extracting clinical data (method),posts + comments,none,GPT-4o-mini extraction,measured,F1 above 0.90 against reference labels,English,no
+R16,Kumar,2025,alcoholism and anxiety,posts,none,"keyword labelling, chi-square tests",partial,a few posts checked by hand,not reported,no
+R17,Sehgal,2026,retatrutide side effects,posts + comments,none,LLM extraction to MedDRA,measured,"use classification, 100 posts: precision 94.4%, recall 97.1%",not reported,no
+R18,Sehgal,2026,side effects,posts + comments,none,LLM extraction to MedDRA,measured,"medication extraction, 100 posts: precision 95%, recall 98%",not reported,no
+R19,Quddos,2023,alcohol,posts + comments,over time,"clustering, classifier",partial,10% of alcohol posts read by hand,English,no
+R20,Bremmer,2024,alcohol,posts + comments,none,thematic analysis,measured,kappa 0.84 on 10% of the posts and comments,not reported,no
+R21,Abbas,2026,stigma,comments,none,"netnography, topic model (Top2Vec)",partial,second researcher audited,English,no
+R22,Pejić,2026,stigma,"threads + comments, TikTok",none,netnography,none,,English,unclear
+R23,Javaid,2024,perceptions of the drugs,posts,over time,"topic model (BERTopic), sentiment",partial,topics and some sentiment labels reviewed,not reported,no
+R24,Carollo,2025,off-label use,posts,none,topic model (BERTopic),none,,not reported,no
+R25,Erhatič,2025,weight loss,posts,none,"ChatGPT-4o extraction, curve fitting",partial,validation set of about 10% of posts,other,no
+R26,Somani,2024,public perceptions,posts + comments,over time,"topic model, Llama 2 labels, sentiment",none,,not reported,no
+R27,Bartal,2025,unreported side effects,posts + comments,"over time, events","entity extraction, network",none,,not reported,no
+R34,Duan,2026,side-effect knowledge graph,posts + comments,over time,GPT-4o mini extraction,measured,"relation extraction, 426 posts: F1 88.5%",English,no

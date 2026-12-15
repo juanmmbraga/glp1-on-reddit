@@ -1,0 +1,63 @@
+doi,reason
+10.1038/scientificamerican0814-78d,magazine article page with no PDF (404); Scientific American web article: no PDF exists
+10.1086/684257,paywalled: 403 on the PDF with this connection; University of Chicago Press: site not served through CAPES; direct access 403
+10.1007/978-3-642-20392-3,"whole book: the page has no single PDF (404);  10.1007/978-3-319-90092-6: whole books; the site only gives front matter (7 pages), kept in partial_front_matter/ and not counted; whole book: only the 7-page front matter is available (kept apart in partial_front_matter/)"
+10.1007/978-3-319-90092-6,whole book: no single PDF (404); whole book: only the 7-page front matter is available (kept apart in partial_front_matter/)
+10.1080/08111140008727849,obituary on Taylor & Francis: the PDF link returned a web page (not open with this connection); Taylor & Francis via CAPES: page does not open over http; obituary with no PDF
+10.1086/589127,University of Chicago: paywalled (403); retry with university login; University of Chicago Press: site not served through CAPES; direct access 403
+10.1089/act.2021.29318.dlk,SAGE/Liebert: paywalled (403); retry with university login; SAGE/Liebert via CAPES: 403 on the PDF (no entitlement)
+10.1007/978-3-319-32010-6_92,Springer chapter: the PDF link failed (error then 404); retry with university login; Springer reference-work chapter: no PDF link even with CAPES
+10.1089/bfm.2010.0075,SAGE/Liebert: paywalled (403); retry with university login; SAGE/Liebert via CAPES: 404 on the PDF (no entitlement)
+10.1016/s2213-8587(22)00318-7,Lancet: abstract page only (paywalled); retry later through the CAPES proxy; first try via proxy found no PDF link (404); ScienceDirect via CAPES: UFMG does not subscribe to this content
+10.1016/b978-0-12-809523-2.00018-2,ScienceDirect book chapter: abstract page only (paywalled); retry later through the CAPES proxy; Elsevier book chapter via CAPES: sign-in wall; not covered by the subscription
+10.1016/b978-0-12-420124-8.00008-9,ScienceDirect book chapter: abstract page only (paywalled); retry later through the CAPES proxy; Elsevier book chapter via CAPES: UFMG does not subscribe (abstract page only)
+10.1016/j.jaad.2026.04.890,conference abstract (77514): the page has the abstract only; no PDF exists; conference abstract (supplement): no full text exists
+10.1016/j.toxac.2024.11.005,ScienceDirect: abstract page only (paywalled); retry later through the CAPES proxy; ScienceDirect via CAPES: UFMG does not subscribe to this journal
+10.1016/s2352-4642(18)30176-7,Lancet Child & Adolescent Health: only HTML came back (paywalled); retry later through the CAPES proxy; ScienceDirect via CAPES: UFMG does not subscribe to this content (abstract page only)
+10.1016/j.urology.2020.03.052,Urology (goldjournal.net): abstract page only (paywalled); retry later through the CAPES proxy; Urology (goldjournal.net) via CAPES: sign-in form only
+10.1016/j.ptdy.2021.06.012,ScienceDirect-hosted: PDF blocked for scripts (403); needs a manual click; Elsevier Article Locator: Article Not Available (dead link)
+10.1136/bmjspcare-2014-000660,BMJ editorial: PDF address returns a web page (paywalled); BMJ: same as bmj.h405
+10.1007/978-3-319-32001-4_92-1,reference-work chapter: PDF address gives 404 even with university login; Springer reference-work chapter: no PDF link even with CAPES
+10.1038/7248750c,old Nature item: no PDF on the site; old Nature item (1950s): no PDF on the site
+10.1136/annrheumdis-2012-eular.1925,conference abstract: no full text exists
+10.1136/bmj.307.6916.1423-d,BMJ 1993 letter: PDF address returns a web page (no PDF); BMJ: same as bmj.h405
+10.1177/000313131706700108,SAGE article: 403 on the PDF (paywalled)
+10.1136/bmj.h405,"BMJ feature: PDF address returns a web page (paywalled); BMJ: PDF address returns a web page; CAPES proxy blocked by BMJ (""Unable to connect"")"
+10.1211/pj.2025.1.385590,Pharmaceutical Journal web feature: no PDF exists (web article only); Pharmaceutical Journal web feature: no PDF exists
+10.1258/135626203762826290,SAGE (JRSM) article: 403 on the PDF (paywalled)
+10.1038/7231762c,old Nature item: no PDF on the site; old Nature item (1950s): no PDF on the site
+10.1332/policypress/9781529235333.001.0001,whole book: no single PDF
+10.1136/bmj.1.2579.1384,BMJ 1950s item: PDF address returns a web page (no PDF); BMJ: same as bmj.h405
+10.18130/zxgm-ry36,UVA thesis repository: record page without a download link (maybe embargoed)
+10.14321/crnewcentrevi.24.2.0095,Scholarly Publishing Collective: abstract page only (paywalled); Scholarly Publishing Collective: abstract page only; CAPES not tried; Scholarly Publishing Collective: the full-text address redirects to the abstract page (no access for UFMG). Tried 1 Nov.
+10.1038/177610b0,old Nature item: no PDF on the site; old Nature item (1950s): no PDF on the site
+10.2337/cd24-0062,"ADA Clinical Diabetes: abstract page only, no PDF link (retry with CAPES proxy); ADA Clinical Diabetes: only a buy option, no subscription through CAPES"
+10.2217/fca-2021-0129,Taylor & Francis (Future Cardiology) editorial: no access (retry with CAPES proxy); Taylor & Francis via CAPES: no PDF for this editorial (Get Access page)
+10.1890/0012-9623-94.3.265,Wiley (ESA Bulletin): 403 on the PDF (retry with CAPES proxy); Wiley (ESA Bulletin) via CAPES: 403 on the PDF
+10.21125/edulearn.2017.2501,IATED library: 403 on the PDF
+10.2139/ssrn.4043254,SSRN: PDF link returns a web page (download button needs a click); SSRN: Download button gives no file even with the user watching (delivery blocked or needs a human step); abstract page only
+10.21608/esdlj.2026.470049.1001,"Egyptian journal: redirect unstable, PDF not reachable; Egyptian Knowledge Bank journal (esdlj.journals.ekb.eg): the host does not answer from this network (Chrome error page; curl timed out); CAPES proxy returns 404. A VPN to another country might open it."
+10.5287/ora-yqqx94jbv,Oxford ORA: record page has no download link (embargoed or restricted); Oxford ORA thesis: record page has no download link (embargoed or restricted)
+10.7748/ns.30.34.33.s43,RCNI Nursing Standard: no PDF link on the page (paywalled); RCNI Nursing Standard feature: no PDF link even with CAPES
+10.64628/aa.d3rnayr4q,The Conversation web article: no PDF exists (web page only); The Conversation web article: no PDF exists
+10.2139/ssrn.3306954,"SSRN: same as 4043254; not clicked; SSRN: the download request passes a Cloudflare check but no file is produced, in the automated Chrome and in the user's own clicks (1 Nov); likely needs a different browser or a VPN.; SSRN: on the retry of 1 Nov the PDF request from inside the SSRN tab returned HTTP 429 (too many requests from this network, a 6 KB error page, no PDF) for all three; retry from another network (VPN) or later."
+10.2139/ssrn.5472622,"SSRN: same as 4043254; not clicked; SSRN: same as 10.2139/ssrn.3306954.; SSRN: on the retry of 1 Nov the PDF request from inside the SSRN tab returned HTTP 429 (too many requests from this network, a 6 KB error page, no PDF) for all three; retry from another network (VPN) or later."
+10.2139/ssrn.5118251,"SSRN: same as 4043254; not clicked; SSRN: same as 10.2139/ssrn.3306954.; SSRN: on the retry of 1 Nov the PDF request from inside the SSRN tab returned HTTP 429 (too many requests from this network, a 6 KB error page, no PDF) for all three; retry from another network (VPN) or later."
+10.5325/jhistrhetoric.23.3.0349,not tried through CAPES (Penn State Press); Penn State Press via Scholarly Publishing Collective: the full-text address redirects to the abstract page (no access for UFMG); the CAPES proxy returns 404. Tried 1 Nov.
+10.2307/jj.18323758,"JSTOR book: Crossref chooser page, no direct PDF"
+10.51952/9781529235364,"whole book (Bristol University Press): Crossref chooser page, no direct PDF"
+10.46692/9781529235364,whole book (Bristol University Press): no direct PDF
+10.5406/21564795.44.3.01,"University of Illinois Press: Crossref chooser page, no direct PDF"
+10.4018/978-1-4666-9787-4.ch148,IGI Global chapter: resolver service unavailable
+10.4018/978-1-61350-347-8.ch014,IGI Global chapter: resolver service unavailable
+10.4135/9781036232214.n15,SAGE Knowledge chapter: URL does not exist through CAPES
+10.4135/9781446270066.n11,SAGE Knowledge chapter: URL does not exist through CAPES
+10.4324/9781003315254-3,Taylor & Francis book chapter: no PDF link (paywalled)
+10.1211/pj.2022.1.156543,Pharmaceutical Journal web feature: no PDF exists
+10.1211/pj.2022.1.157538,Pharmaceutical Journal web feature: no PDF exists
+10.64628/ab.g9agxua76,web article (DOI prefix 10.64628): no PDF exists
+10.64628/aa.cmk4ntxqu,web article (DOI prefix 10.64628): no PDF exists
+10.17605/osf.io/ckums,"OSF record: preregistration or project page, no paper"
+10.55277/researchhub.f5qmxj2o,ResearchHub page: no PDF link found
+10.29327/2824458.23.1-6,not tried through CAPES; Revista de Endocrinologia & Diabetes Clinica e Experimental: the DOI opens only the journal home; articles are inside whole-issue PDFs on a Wix page (15 links) and the in-page fetch of the big files timed out. Not obtained; the issue PDFs could be downloaded by hand and searched.
+10.48448/v9y3-wm36,not tried through CAPES; Underline.io: a video/lecture page sold by subscription ($9/month) or pay-per-view ($4.99); no paper file; Scholar finds no other copy. Tried 1 Nov.

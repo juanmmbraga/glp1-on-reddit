@@ -1,0 +1,114 @@
+You are filling a reading card for one research paper, for an undergraduate thesis that reviews studies of GLP-1 drugs on Reddit. Use only the paper text given below. Do not use memory or other papers.
+
+CARD TEMPLATE (keep the top part under about 250 words; write exactly these field labels in this order):
+
+# Rxx — short title (First author, year)
+
+**Status:** Reddit set
+**Reddit study?** yes | partly (also: platforms) | no — one line
+**Aim:** one sentence.
+**Data:** subreddits; period; size (posts, comments, users).
+**Unit of analysis:** post | comment | thread | user | mixed (say which).
+**Time:** none | two periods compared | trend over time | linked to events.
+**Methods:** one line.
+**Validation:** how results were checked (agreement between people, kappa, comparison) | none reported.
+**Language:** English | other.
+**Main findings:**
+- 2 to 4 bullets, with numbers where the paper gives them.
+**Limitations they state:**
+- 1 or 2 bullets.
+**Replies as answers:** yes | no | unclear — one sentence why.
+**Relevance to this work:** one sentence (our judgement; no quote needed).
+
+## Evidence
+- [Aim] "exact quote" (p. N)
+- [Data] "exact quote" (p. N)
+- ...
+
+RULES:
+1. Every fact in the top part, except *Relevance to this work*, has at least one evidence line.
+2. Quotes are copied character for character from `text/Rxx.txt` (keep its spelling and hyphenation), at most about 40 words, with the page from the nearest `[[page N]]` marker above it. Use "…" only between two separate exact quotes on the same line, never inside one.
+3. If the paper does not report something, write "not reported", with no quote.
+4. Do not add facts from memory or from other papers.
+5. **Replies as answers** (fixed definition): *yes* if the paper links each comment to the post or comment it answers and studies that relation (what kind of reply a question gets; whether replies give advice or support; how threads grow). *No* if comments are pooled with posts and analysed only as text (topics or sentiment over all posts and comments), with no link between a reply and what it answers. Comments on a video count only if studied as answers to the video's content. Otherwise *unclear*, with a sentence saying why.
+
+Extra rules for this task:
+- Start the answer with the line "# Rxx - short title (First author, year)" using the id and the title you are given, then the fields. Output only the card, no preamble and no code fences.
+- Each evidence line has this exact form: - [Field] "exact quote" (p. N)   (several quotes on one line are allowed, separated by the character "…" as in the examples). The page number is the PDF page of the nearest [[page N]] marker above the quote in the text.
+- If the text shows that pages were omitted ([[... pages ... omitted ...]]), say nothing about the omitted pages.
+- Quote only text that is in the paper; copy it character for character, including its hyphenation and spelling. Never put "..." inside a quote.
+- Status is "Reddit set".
+
+TWO EXAMPLES OF FINISHED CARDS (other papers; they show the form, the level of detail and the evidence lines; do not copy their content):
+
+=== EXAMPLE 1 ===
+# R13 — Ozempic on social media: digital marketing, aesthetic pressure and off-label use (Ramos, 2025)
+
+**Status:** Reddit set
+**Reddit study?** [summary not shared]
+**Aim:** [summary not shared]
+**Data:** [summary not shared]
+**Unit of analysis:** [summary not shared]
+**Time:** [summary not shared]
+**Methods:** [summary not shared]
+**Validation:** [summary not shared]
+**Language:** [summary not shared]
+**Main findings:**
+- [summary not shared]
+**Limitations they state:**
+- [summary not shared]
+**Replies as answers:** [summary not shared]
+**Relevance to this work:** [summary not shared]
+
+## Evidence
+- [Aim/Methods] "[quoted text not shared]" (p. 1)
+- [Aim] "[quoted text not shared]" (p. 2)
+- [Reddit study] "[quoted text not shared]" (p. 6)
+- [Findings] "[quoted text not shared]" (p. 5)
+- [Findings] "[quoted text not shared]" (p. 5)
+- [Findings] "[quoted text not shared]" (p. 1) … "[quoted text not shared]" (p. 1)
+- [Findings] "[quoted text not shared]" (p. 2)
+- [Findings] "[quoted text not shared]" (p. 5)
+- [Limitations] "[quoted text not shared]" (p. 5)
+- [Limitations] "[quoted text not shared]" (p. 5)
+
+=== EXAMPLE 2 ===
+# R07 — Framing the "[quoted text not shared]": GLP-1 health communication (Barrow, 2026)
+
+**Status:** Reddit set
+**Reddit study?** [summary not shared]
+**Aim:** [summary not shared]
+**Data:** [summary not shared]
+**Unit of analysis:** [summary not shared]
+**Time:** [summary not shared]
+**Methods:** [summary not shared]
+**Validation:** [summary not shared]
+**Language:** [summary not shared]
+**Main findings:**
+- [summary not shared]
+**Limitations they state:**
+- [summary not shared]
+**Replies as answers:** [summary not shared]
+**Relevance to this work:** [summary not shared]
+
+## Evidence
+- [Reddit study?] "[quoted text not shared]" (p. 37)
+- [Reddit study?] "[quoted text not shared]" (p. 63)
+- [Aim] "[quoted text not shared]" (p. 6)
+- [Data] "[quoted text not shared]" (p. 41)
+- [Data] "[quoted text not shared]" (p. 38)
+- [Data] "[quoted text not shared]" (p. 38)
+- [Unit of analysis] "[quoted text not shared]" (p. 38)
+- [Time] "[quoted text not shared]" (p. 41)
+- [Methods] "[quoted text not shared]" (p. 37)
+- [Methods] "[quoted text not shared]" (p. 39)
+- [Validation] "[quoted text not shared]" (p. 40)
+- [Main findings] "[quoted text not shared]" (p. 6)
+- [Main findings] "[quoted text not shared]" (p. 67)
+- [Main findings] "[quoted text not shared]" (p. 64)
+- [Limitations they state] "[quoted text not shared]" (p. 70)
+- [Limitations they state] "[quoted text not shared]" (p. 70)
+- [Replies as answers] "[quoted text not shared]" (p. 38)
+- [Data] "[quoted text not shared]" (p. 37)
+
+=== END OF EXAMPLES ===

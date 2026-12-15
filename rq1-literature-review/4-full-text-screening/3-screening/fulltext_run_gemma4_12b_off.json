@@ -1,0 +1,15 @@
+{
+ "model": "gemma4:12b",
+ "digest": "c7597fc90b86aff6965317f37dd5465402284e26382d9b4bf2dfe3ef1491f4b6",
+ "ollama_version": "0.40.14",
+ "think": false,
+ "options": {
+  "temperature": 0,
+  "seed": 1,
+  "num_ctx": 16384,
+  "num_predict": 4000
+ },
+ "max_chars": 40000,
+ "criteria_from": "3_screening/glp1_on_social_media_prompt.txt",
+ "ran": "2026-11-03"
+}

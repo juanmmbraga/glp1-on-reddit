@@ -1,0 +1,15 @@
+{
+ "model": "gpt-oss:20b",
+ "digest": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe",
+ "ollama_version": "0.40.14",
+ "think": "medium",
+ "options": {
+  "temperature": 0,
+  "seed": 1,
+  "num_ctx": 16384,
+  "num_predict": 8000
+ },
+ "max_chars": 40000,
+ "criteria_from": "3_screening/glp1_on_social_media_prompt.txt",
+ "ran": "2026-11-03"
+}

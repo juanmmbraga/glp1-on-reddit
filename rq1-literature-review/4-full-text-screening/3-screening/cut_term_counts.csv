@@ -1,0 +1,158 @@
+key,title,characters,outcome,gemma4_12b,gpt_oss_20b,drug_names_before_cut,drug_names_after_cut,platform_words_before_cut,platform_words_after_cut
+10.1080/00031305.2016.1154108,"The ASA Statement on p-Values: Context, Process, and Purpose",27380,excluded_on_full_text,exclude,exclude,0,0,0,0
+10.1002/wps.20883,The growing field of digital psychiatry: current evidence and the futu,79403,excluded_on_full_text,exclude,exclude,0,0,30,4
+10.1007/s12630-023-02550-y,Anesthesia and glucagon-like peptide-1 receptor agonists: proceed with,29442,excluded_on_full_text,exclude,exclude,30,0,9,0
+10.1111/j.1467-9566.2005.00465.x,"Pro‐anorexia, weight‐loss drugs and the internet: an ‘anti‐recovery’ e",61616,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.15265/iy-2014-0004,Big Data in Science and Healthcare: A Review of Recent Literature and ,26446,excluded_on_full_text,exclude,exclude,0,0,12,0
+10.5204/mcj.561,"Twitter Archives and the Challenges of ""Big Social Data"" for Media and",20444,excluded_on_full_text,exclude,exclude,0,0,123,0
+10.1371/journal.pgph.0005516,Beyond the prescription: Global observations on the social implication,37146,excluded_on_full_text,include,exclude,6,0,16,0
+10.1177/10497323251350876,“I Believe in Santa Claus” and Ozempic: A Foucauldian Discourse Analys,69166,included_on_full_text,include,include,39,36,14,0
+10.1016/s2215-0366(15)00011-5,We are the robots.,3014,excluded_on_full_text,exclude,exclude,0,0,0,0
+10.1126/science.aao2728,Global science for city policy,14920,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1002/per.2141,"Continued Quality, Openness, and Curiosity at the European Journal of ",12786,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1186/s12967-026-07702-4,Dietary intake patterns and nutritional adequacy among adults with ove,28801,excluded_on_full_text,exclude,exclude,12,0,2,0
+influencermarketingoninstagram-2017,Influencer Marketing on Instagram,67478,excluded_on_full_text,exclude,exclude,0,0,125,77
+10.2196/78391,Patient Perceptions of Ozempic (Semaglutide) for Weight Loss: Mixed Me,50479,included_on_full_text,include,include,66,12,1,0
+10.1093/ije/dyu053,Psychiatric epidemiology and global mental health: joining forces,29836,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.2196/preprints.24681,Public Perspectives on Anti-Diabetic Drugs: Exploratory Analysis of Tw,42531,excluded_on_full_text,include,exclude,4,0,172,6
+10.1038/s41387-026-00423-z,"“And just like that, quiet”: a content analysis of TikTok videos on fo",47181,included_on_full_text,include,exclude,20,5,61,16
+10.1016/j.biopsych.2026.07.010,Therapeutic Potential of Incretin-Based Therapies for Alcohol Use Diso,37126,included_on_full_text,include,include,82,0,3,0
+10.1093/asjof/ojag080,Response by Sharp to: “Ozempic Face” in Plastic Surgery: A Systematic ,3970,excluded_on_full_text,exclude,exclude,7,0,1,0
+10.1145/2502081.2508118,"Structured exploration of who, what, when, and where in heterogeneous ",22285,excluded_on_full_text,exclude,exclude,0,0,25,0
+10.3389/fphar.2018.00439,Descriptions of Adverse Drug Reactions Are Less Informative in Forums ,40250,excluded_on_full_text,exclude,exclude,12,0,14,0
+10.1093/asj/sjad258,Further Research on Internet Searches for On- and Off-Label Use of Wei,6135,excluded_on_full_text,exclude,include,6,0,13,0
+10.1007/s11125-020-09524-8,Physical literacy on the global agenda,6787,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1016/j.soard.2019.01.009,Recent trends in intensive treatments of obesity: Is academic research,33417,excluded_on_full_text,exclude,exclude,0,0,54,0
+10.1016/s0140-6736(16)30886-8,Organ donation depends on trust.,5193,excluded_on_full_text,exclude,exclude,0,0,4,0
+10.4236/jbm.2026.142019,A Shift from Diabetic Clinical Therapy to Aesthetic Use: The Ozempic P,28062,excluded_on_full_text,exclude,include,102,0,8,0
+10.1016/s2213-8587(26)00069-0,Viral medicine: social media and new expectations of obesity treatment,6211,excluded_on_full_text,exclude,exclude,6,0,13,0
+10.1002/cpt.952,Reverse Translation: The Art of Cyclical Learning,28798,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.3109/09540261.2015.1026239,Social media in medicine: The volume that Twitter built,9254,excluded_on_full_text,exclude,exclude,0,0,46,0
+10.1016/j.acra.2016.01.011,The Impact Factory,7847,excluded_on_full_text,exclude,exclude,0,0,3,0
+10.1145/3067094,Can liberty survive the digital age?,4968,excluded_on_full_text,exclude,exclude,0,0,3,0
+10.1038/nchem.989,A great question.,5841,excluded_on_full_text,exclude,exclude,0,0,2,0
+10.51891/rease.v10i6.14415,A INFLUÊNCIA DA MÍDIA SOCIAL NOS MEDICAMENTOS PARA EMAGRECIMENTO,34114,excluded_on_full_text,exclude,exclude,18,0,18,0
+sentimentalanalysisonfacebookcommentsusingdataminingtechnique-2019,Sentimental Analysis on Facebook comments using Data Mining Technique,34201,excluded_on_full_text,exclude,exclude,0,0,106,0
+10.5688/ajpe776113,Health Information Technology: Are We Aware and Engaged?,6388,excluded_on_full_text,exclude,exclude,0,0,2,0
+10.1016/j.rbmo.2013.04.009,A patient perspective.,9650,excluded_on_full_text,exclude,exclude,0,0,2,0
+leadershipandresearchadministration-2014,Leadership and Research Administration.,13055,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1145/2591607,Tweet tweet!,2703,excluded_on_full_text,exclude,exclude,0,0,9,0
+interdisciplinaritytheconstructionofworldviewsandthedisseminationofscientificresults-2008,Interdisciplinarity : The Construction of Worldviews and the Dissemina,34278,excluded_on_full_text,exclude,exclude,0,0,0,0
+10.2139/ssrn.5243583,"“Oh, oh, oh, Ozempic!”1: The Glamorization of Ozempic and Restrictive ",46452,included_on_full_text,include,include,59,9,27,6
+10.1016/j.matt.2023.07.021,Getting DEEP with machine learning,0,excluded_on_full_text,exclude,exclude,0,0,0,0
+10.1044/leader.ftr1.24072019.42,Does Truth Have a Future?,25788,excluded_on_full_text,exclude,exclude,0,0,4,0
+10.1111/j.1600-0560.2012.01947.x,The light bulb,12610,excluded_on_full_text,exclude,exclude,0,0,0,0
+10.1016/j.diabres.2020.108491,Lessons from COVID-19: How human behaviour may influence the science,7857,excluded_on_full_text,exclude,exclude,0,0,0,0
+10.1016/j.tem.2012.12.001,Appetite and the brain: you are what you eat.,8990,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1017/s0029665124006256,Understanding Searches for ‘Weight Loss’ Using Google Trends,3246,excluded_on_full_text,exclude,exclude,1,0,5,0
+10.48127/gu-nse/24.21.57,30th NATIONAL SCIENTIFIC PRACTICAL CONFERENCE “NATURAL SCIENCE EDUCATI,25445,excluded_on_full_text,exclude,exclude,0,0,18,0
+10.1016/j.pcl.2024.04.007,Obesity: Post-Pandemic Weight Management,18685,excluded_on_full_text,exclude,exclude,16,0,14,0
+10.1007/s11673-018-9872-7,Social Media: The Unnamed Plaintiff,16527,excluded_on_full_text,exclude,exclude,0,0,15,0
+10.1038/sj.bdj.2016.315,Orthodontics: Not so fast,7840,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.2991/essaeme-15.2015.33,Research on Integrated Marketing Communication in the Mobile Internet ,14434,excluded_on_full_text,exclude,exclude,0,0,0,0
+10.1016/s2213-8587(22)00195-4,What's preventing us from curbing the obesity crisis?,5882,excluded_on_full_text,exclude,exclude,16,0,1,0
+10.1136/neurintsurg-2017-013217,Our job,9266,excluded_on_full_text,exclude,exclude,0,0,5,0
+10.1016/j.carage.2016.05.008,Sometimes Treatment Is Hard To Swallow,16222,excluded_on_full_text,exclude,exclude,0,0,0,0
+10.1007/bf03391787,The View From Here,7383,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1215/08992363-2346295,Ulf Hannerz,33538,excluded_on_full_text,exclude,exclude,0,0,3,0
+10.1007/s11606-020-05798-y,Rollman and Brent: Phonotype,3437,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.2196/preprints.24681,Public Perspectives on Anti-Diabetic Drugs: Exploratory Analysis of Tw,40300,excluded_on_full_text,include,exclude,4,0,150,0
+situationawaresmartercommerce-2012,Situation-aware smarter commerce,10459,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1016/j.carage.2019.07.006,New Caring Coeditors Followed Different Paths to Same Destination,15786,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1016/j.jadohealth.2019.04.016,Can We Put Our Hoodies On and Get to Work?,23782,excluded_on_full_text,exclude,exclude,0,0,1,0
+whyinteractonlineifitsnotassessed-2001,Why interact online if it's not assessed?,19057,excluded_on_full_text,exclude,exclude,0,0,0,0
+10.1111/1753-0407.12831,Talks and tweets from the ADA,19033,excluded_on_full_text,exclude,exclude,9,0,2,0
+10.1016/j.tree.2018.11.008,A Modern-Day Darwin,5465,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1016/j.jid.2017.09.012,JID Connector: Your Link to Content and Colleagues,6847,excluded_on_full_text,exclude,exclude,0,0,8,0
+10.1145/3057727,The Letter from Prof. Maj. Gen. (Ret.) Isaac Ben-Israel,3012,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1016/j.cub.2016.03.005,Justin Marshall,18353,excluded_on_full_text,exclude,exclude,0,0,7,0
+isthereadoctorinthecrowd-2015,Is there a Doctor in the Crowd ?,52337,excluded_on_full_text,exclude,exclude,0,0,5,1
+10.1038/laban.724,Us and them,5161,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1007/s13181-014-0435-y,Riding Off into the Sunset,5418,excluded_on_full_text,exclude,exclude,0,0,3,0
+10.1145/2667631,Technology for talking,2812,excluded_on_full_text,exclude,exclude,0,0,2,0
+10.1111/j.1753-0407.2012.00197.x,Journal of Diabetes NEWS,44126,excluded_on_full_text,exclude,exclude,10,0,1,0
+10.1111/j.1747-4949.2012.00821.x,Multidisciplinary Stroke Management,2241,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1016/j.cell.2013.06.017,June is the cruelest month.,8163,excluded_on_full_text,exclude,exclude,0,0,2,0
+10.1007/s11606-012-2078-5,Vision and Persistence: Changing the Education of Physicians is Possib,9891,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1016/s0828-282x(10)70473-6,Giving and getting more: The Canadian Cardiovascular Society wants you,13165,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1016/s0735-1097(24)04673-4,ARTIFICIAL INTELLIGENCE ANALYSIS OF SOCIAL MEDIA POSTS ON GLUCAGON-LIK,2832,included_on_full_text,include,include,12,0,7,0
+10.1016/j.fertnstert.2024.07.505,GLP-1 RECEPTOR AGONIST FOR WEIGHT LOSS AND INFERTILITY: COMPARISON BET,8645,included_on_full_text,include,include,0,0,25,0
+10.1080/07359683.2026.2687299,Exploring signaling and health beliefs in social media influencer comm,74373,included_on_full_text,include,include,12,3,35,8
+10.1007/s00464-026-13149-x,Pre-operative concerns and post-operative satisfaction: comparing atti,33287,included_on_full_text,include,include,32,0,70,0
+10.56344/2675-4827.v7n1a2026.7,O uso indiscriminado da semaglutida e seus efeitos adversos: implicaçõ,25288,excluded_on_full_text,exclude,exclude,88,0,5,0
+10.61164/pbnt4v78,INFLUÊNCIA DAS REDES SOCIAIS NA AUTOMEDICAÇÃO: DESAFIOS E ATUAÇÃO DO F,89739,excluded_on_full_text,include,exclude,1,6,33,36
+linfluencedesrseauxsociauxsurlaprisedemdicamentslephnomneozempic-2025,L'influence des réseaux sociaux sur la prise de médicaments : le phéno,228795,included_on_full_text,include,include,13,263,22,210
+10.51891/rease.v12i2.24249,O USO OFF-LABEL DE AGONISTAS DO RECEPTOR DE GLP-1 PARA EMAGRECIMENTO E,35380,excluded_on_full_text,exclude,include,17,0,24,0
+10.51161/iii-conasau/46937,A GLAMORIZAÇÃO DOS ANÁLOGOS DE GLP-1 NAS MÍDIAS SOCIAIS,2698,excluded_on_full_text,exclude,exclude,3,0,1,0
+10.5281/zenodo.21778511,"""CANETAS EMAGRECEDORAS"": MEDICALIZAÇÃO DO CORPO E DESIGUALDADES NO ACE",0,excluded_on_full_text,exclude,exclude,0,0,0,0
+10.1192/j.eurpsy.2025.411,Theoretical Mechanisms of GLP-1 Receptor Agonist-Induced Depression in,12645,excluded_on_full_text,exclude,exclude,1,0,1,0
+10.70058/cjm.1852434,A Content Analysis of Web Pages on “Weight-Loss Injections”,26777,excluded_on_full_text,exclude,exclude,9,0,9,0
+10.11606/003252191,Explorando o potencial terapêutico dos análogos de GLP-1 : uma revisão,48231,excluded_on_full_text,exclude,exclude,69,21,5,14
+10.55905/rdelosv18.n75-230,O uso indiscriminado dos análogos GLP-1,19679,excluded_on_full_text,exclude,exclude,37,0,6,0
+10.1016/j.soard.2026.02.352,4228 ASSESSING QUALITY OF PATIENT EDUCATION ON GLP1 MEDICATIONS VIA SO,5837,included_on_full_text,include,include,9,0,8,0
+10.3102/1575936,Truly Social or Simply Coincident: Mining Peer Interaction in Asynchro,16642,excluded_on_full_text,exclude,exclude,0,0,2,0
+10.11606/003202251,O uso off-label de Ozempic (semaglutida) para tratamento da obesidade ,54085,excluded_on_full_text,exclude,exclude,99,29,7,2
+10.1211/pj.2026.1.395589,The dark side of the ‘miracle jab’: why eating disorder safety cannot ,18772,excluded_on_full_text,exclude,exclude,16,0,2,0
+10.22533/at.ed.1561325160415,USO EXCESSIVO DA SEMAGLUTIDA PARA EMAGRECIMENTO,34300,excluded_on_full_text,exclude,exclude,77,0,8,0
+semaglutidearevolutionarydiabetesdrugorafadcelebrityendorsement-2025,"Semaglutide: A Revolutionary Diabetes Drug, or a Fad Celebrity Endorse",42042,excluded_on_full_text,exclude,exclude,148,6,7,0
+10.47760/ijcsmc.2021.v10i11.003,Leveraging Cloud Computing and Microservices for Tweet Analysis,10159,excluded_on_full_text,exclude,exclude,0,0,48,0
+10.5281/zenodo.20092224,The Standardization of the Unfeeling Body The Loss of Embodied Judgmen,439950,excluded_on_full_text,exclude,exclude,39,121,1,7
+10.46919/archv6n3-009,O crescente uso de análogos do GLP-1 para perda de peso: uma ameaça à ,17701,excluded_on_full_text,exclude,uncertain,29,0,10,0
+10.1145/3794786.3830741,Watching What We Eat: Information Quality and Body Image in Diet-Relat,44912,excluded_on_full_text,include,exclude,8,1,31,4
+adultosfrmacosaprobadosysuaplicacinenlaprcticaclnica-2026,Adultos: fármacos aprobados y su aplicación en la práctica clínica,0,excluded_on_full_text,exclude,exclude,0,0,0,0
+10.69849/revistaft/ch10202511210527,A INFLUÊNCIA DA CULTURA DA MAGREZA NA ADOÇÃO DE PRÁTICAS ALIMENTARES P,47532,excluded_on_full_text,include,exclude,0,0,47,3
+10.1111/dme.15190,"Update on technologies, medicines and treatments",27879,excluded_on_full_text,exclude,exclude,21,0,2,0
+10.1038/s41407-024-2695-y,Ed's letter,0,excluded_on_full_text,exclude,exclude,0,0,0,0
+10.2139/ssrn.5048682,From Virtual Reality to Reality Check,31187,excluded_on_full_text,exclude,exclude,0,0,0,0
+10.1038/nchem.2292,Blogroll: Patently inventive,6651,excluded_on_full_text,exclude,exclude,0,0,2,0
+10.5281/zenodo.22816500,WP-2026-02 — A Maior População Injetável sem Vigilância da História: U,23857,excluded_on_full_text,exclude,include,2,0,10,0
+cvotsummitreport2023-2026,CVOT Summit Report 2023,70957,excluded_on_full_text,exclude,exclude,37,5,0,0
+10.1057/dddmp.2012.27,"The Science of Social: Beyond hype, likes & followers",5890,excluded_on_full_text,exclude,exclude,0,0,10,0
+10.1016/j.carage.2016.08.003,Pictures Don’t Tell the Whole Story; Numbers Do,8188,excluded_on_full_text,exclude,exclude,0,0,7,0
+10.1016/j.japh.2017.02.001,Academies unite to make an impact in patient care,23049,excluded_on_full_text,exclude,exclude,0,0,12,0
+10.1016/j.japh.2019.01.015,Moving the profession forward together,29593,excluded_on_full_text,exclude,exclude,0,0,16,0
+10.1016/j.carage.2020.02.023,In Pursuit of Slowness,9220,excluded_on_full_text,exclude,exclude,0,0,4,0
+10.1016/j.nurpra.2021.01.016,Taking Steps to a Healthier Future,5208,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1016/j.japh.2020.02.001,Building community and advancing the profession,28457,excluded_on_full_text,exclude,exclude,0,0,9,0
+10.1016/j.japh.2021.01.033,Unified throughout an unprecedented year,17968,excluded_on_full_text,exclude,exclude,0,0,5,0
+10.1016/j.cub.2019.10.007,Helder Maiato,25321,excluded_on_full_text,exclude,exclude,0,0,5,0
+10.1093/intqhc/mzaf001,Holding up the crystal ball: using regulatory intelligence insights to,7348,excluded_on_full_text,exclude,exclude,1,0,1,0
+10.1016/j.pedhc.2011.03.009,The Stars Are Aligned,4393,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1353/bio.2020.0071,"""I Wanted to Show the Joy"": Interview with Marie Eriel Hobro",13218,excluded_on_full_text,exclude,exclude,0,0,4,0
+10.1016/j.cub.2019.12.040,Harmit Malik,18618,excluded_on_full_text,exclude,exclude,0,0,6,0
+10.1016/j.annemergmed.2020.04.038,A Light in the Dark,6942,excluded_on_full_text,exclude,exclude,0,0,2,0
+10.1016/j.cub.2015.10.041,Bence P. Ölveczky,12053,excluded_on_full_text,exclude,exclude,0,0,2,0
+10.1378/chest.15-0478,Rebuttal From Dr Pack,9411,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1016/j.carage.2018.07.003,The Readmissions Conundrum: How (and What) Are We Doing?,12457,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1016/s2213-2600(21)00039-4,A tribute to the gang,11435,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1097/01.eem.0000490524.84139.35,Medically Clear,13077,excluded_on_full_text,exclude,exclude,0,0,3,0
+10.1016/j.carage.2018.04.005,"In Residents and Staff, Trauma Takes Many Forms",8732,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1016/j.matt.2023.06.032,"Academic trees, growing networks, and your personal branches",10380,excluded_on_full_text,exclude,exclude,0,0,0,0
+10.1016/j.cub.2016.06.038,John M. Archibald,11963,excluded_on_full_text,exclude,exclude,0,0,0,0
+10.1016/j.carage.2017.10.003,"Pain Is Inevitable, Now Treatment Is a Moving Target",17856,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1016/j.yacs.2024.11.001,The Challenging Facelift,25816,excluded_on_full_text,exclude,exclude,1,0,2,0
+10.1007/s10040-020-02125-x,Editor’s Message: The 2019 Editors’ Choice articles,3079,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1145/2770884,Transitional UX,8011,excluded_on_full_text,exclude,exclude,0,0,0,0
+10.1007/s12350-021-02559-0,Top ten takeaways from #ASNC2020: FITs’ perspective,14267,excluded_on_full_text,exclude,exclude,0,0,22,0
+10.1145/1540392.1540393,"Exposure, detection, leverage in the digital soup",3298,excluded_on_full_text,exclude,exclude,0,0,4,0
+themanmadeuniverse-2015,The 'man-made' Universe,29076,excluded_on_full_text,exclude,exclude,0,0,0,0
+10.1016/j.pmr.2014.06.014,Sports medicine. Preface.,2397,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1038/s41567-022-01901-8,An endless pursuit,6865,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1038/sj.bdj.2014.70,A real tweet,4230,excluded_on_full_text,exclude,exclude,0,0,3,0
+upontheadventofeternalseptemberacasestudyonredditcommunitieslatentnetworks-2016,Upon the Advent of Eternal September : a Case Study on Reddit Communit,26201,excluded_on_full_text,exclude,exclude,0,0,52,0
+apcpsp210044267276-2021,AP-CPSP210044 267..276,52523,excluded_on_full_text,exclude,exclude,0,0,7,21
+30thannualcongressoftheeuropeanchildhoodobesitygroupecog-2021,30 th Annual Congress of the European Childhood Obesity Group (ECOG),75489,excluded_on_full_text,exclude,exclude,0,6,14,0
+theflowofsocialmediaonthesubjectoflopezmarcoscasandra-2018,"THE FLOW OF SOCIAL MEDIA ON THE SUBJECT OF... López Marcos, Casandra",56262,excluded_on_full_text,exclude,exclude,0,0,52,17
+10.1016/j.tins.2013.01.001,TiNS special issue: neural control of appetite.,6774,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1177/0196859906294835,Editor's Introduction,6924,excluded_on_full_text,exclude,exclude,0,0,1,0
+researchstatementdatadrivenmechanismdesign-2017,Research Statement : Data Driven Mechanism Design,18143,excluded_on_full_text,exclude,exclude,0,0,1,0
+ascienceofscalingservicehypernetworks-2009,A Science of Scaling : Service Hyper-Networks,29430,excluded_on_full_text,exclude,exclude,0,0,0,0
+10.1016/j.ajhg.2011.12.016,A Century beyond the Fly Room,7824,excluded_on_full_text,exclude,exclude,0,0,2,0
+10.1057/rpm.2011.16,From social media to Monte Carlo,4572,excluded_on_full_text,exclude,exclude,0,0,3,0
+10.1109/mia.2006.1678337,IAS CMD at Sections Congress 2005,6382,excluded_on_full_text,exclude,exclude,0,0,0,0
+loex2012conferencereportcolumbusoh-2012,"LOEX 2012 Conference Report: Columbus, OH",13644,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1038/s41436-018-0374-0,Genetics in Medicine: In this issue,5294,excluded_on_full_text,exclude,exclude,0,0,1,0
+10.1111/ans.12828,Multicentre research gets into training,4610,excluded_on_full_text,exclude,exclude,0,0,1,0
+investigatingprocessesofsocialknowledgeconstructioninonlineenvironments-2018,Investigating processes of social knowledge construction in online env,21010,excluded_on_full_text,exclude,exclude,0,0,3,0
+10.1111/dme.12394,To tweet or not to tweet,2521,excluded_on_full_text,exclude,exclude,0,0,17,0
+10.1016/s8756-3282(07)00416-4,Program Overview,4996,excluded_on_full_text,exclude,exclude,0,0,0,0
