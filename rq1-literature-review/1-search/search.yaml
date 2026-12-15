@@ -1,0 +1,119 @@
+# Name in the author's project: RQ1 - Literature review/1_search.yaml. Copied for the public repository on 15 Dec 2026; not run again after copying.
+# 1_search.yaml - the searches (step 1, 1_search.py).
+#
+#   term_blocks   groups of words that mean the same concept
+#   end_date      the last day every search covers
+#   searches      the searches 1_search.py runs in OpenAlex, PubMed, Scopus, Semantic Scholar
+#                 and Europe PMC
+#
+# How blocks are combined (the same rule in the searches and in the title rules of 2_clean_and_filter.yaml):
+#   blocks listed on the same line are joined with OR  (any of their words)
+#   separate lines are joined with AND                 (one word from each line)
+#
+# How terms are written:
+#   multi-word terms are matched as exact phrases ("social media")
+#   * means any ending: suicid* matches suicide, suicidal, suicidality
+#
+# Inside each block:
+#   core   words that are always used
+#   mesh   PubMed subject headings (MeSH), used only in PubMed searches
+
+term_blocks:
+
+
+  # --- GLP-1 drugs ---
+
+  glp1_drug_class:
+    core: [
+      glucagon-like peptide-1 receptor agonist*, glucagon-like peptide 1 receptor agonist*,
+      GLP-1 receptor agonist*, GLP-1 RA, GLP-1 RAs, GLP-1RA*, GLP1RA*, GLP-1 agonist*,
+      GLP-1 analog*, GLP-1-based therap*, incretin-based therap*, incretin mimetic*]
+    mesh: [
+      Glucagon-Like Peptide-1 Receptor Agonists, Glucagon-Like Peptide-1 Receptor,
+      Glucagon-Like Peptide 1, Incretins]
+
+  glp1_generic_names:
+    core: [
+      semaglutide, tirzepatide, liraglutide, dulaglutide, exenatide, lixisenatide, albiglutide,
+      retatrutide, orforglipron]
+    mesh: [Liraglutide, Exenatide]
+
+  glp1_brand_names:
+    core: [
+      Ozempic, Wegovy, Rybelsus, Mounjaro, Zepbound, Saxenda, Victoza, Trulicity, Byetta,
+      Bydureon, Foundayo]
+
+  # How the public and the press name these drugs, in English and Portuguese. Used only
+  # together with social-media terms, where these phrases are specific enough. Bare
+  # "GLP-1" is included for the same reason: posts and their studies write "GLP-1
+  # community" or "GLP-1 therapies".
+  glp1_lay_terms:
+    core: [
+      GLP-1, GLP1, GLP-1s, GLP1s, GLP-1 medication*, GLP-1 drug*, GLP-1 injection*,
+      weight loss drug*, weight-loss drug*, weight loss medication*, weight-loss medication*,
+      weight loss injection*, weight-loss injection*, weight loss jab*, weight-loss jab*,
+      weight loss shot*, skinny jab*, fat jab*,
+      anti-obesity medication*, anti-obesity drug*, anti-obesity pharmacotherap*,
+      obesity medication*, obesity management medication*, obesity pharmacotherapy,
+      GIP/GLP-1, Ozempic face,
+      caneta emagrecedora, canetas emagrecedoras, remédio para emagrecer, remédios para emagrecer,
+      injeção para emagrecer, medicamento para obesidade, medicamentos para obesidade]
+
+  # Newer molecules, Portuguese generic names and Brazilian brands. Used only in the
+  # GLP-1 social-media search, so the other GLP-1 searches are unchanged.
+  glp1_more_names:
+    core: [
+      cagrilintide, CagriSema, survodutide, mazdutide, MariTide, maridebart cafraglutide,
+      amycretin, ecnoglutide, efpeglenatide,
+      semaglutida, tirzepatida, liraglutida, dulaglutida, exenatida, lixisenatida, retatrutida,
+      agonista do receptor de GLP-1, agonistas do receptor de GLP-1,
+      análogo de GLP-1, análogos de GLP-1,
+      Olire, Lirux, Poviztra, Extensior, Ozivy, Semavy, Owozy]
+
+  # --- Platforms ---
+
+  # Social media and online communities in general.
+  social_media:
+    core: [
+      social media, Reddit, subreddit*, TikTok, Twitter, tweet*, YouTube, Instagram, Facebook,
+      online forum*, online communit*, online health communit*, discussion forum*,
+      user-generated content, social networking site*]
+    mesh: [Social Media, Social Networking, Infodemiology]
+
+  # Online attention and other platforms, in English and Portuguese. Used only in the
+  # GLP-1 social-media search. Content outside social media (drug review sites, websites,
+  # online sellers) is left out on purpose. "Influencer" is left out because OpenAlex
+  # matches word stems, so it also finds every abstract with "influence".
+  online_attention:
+    core: [
+      infodemiolog*, infoveillance, digital epidemiology, Google Trends, search interest,
+      search trends, search queries, online search*, netnograph*,
+      online discussion*, online discourse, social listening, hashtag*,
+      short video*, short-video platform*, short-form video*,
+      Douyin, Bilibili, Weibo, Xiaohongshu, Telegram, Quora, X (formerly Twitter),
+      patient forum*, web forum*,
+      redes sociais, mídias sociais, mídia social, fórum online, fóruns online,
+      comunidade online, comunidades online, conteúdo gerado por usuários,
+      infodemiologia, vídeos curtos, discussões online]
+end_date: 2026-10-13
+
+# Each search combines blocks (see the rule at the top). Optional settings:
+#   start_date                first day of the period (none: no start)
+#   reviews_only              only review articles
+#   languages                 publication languages (en, pt, es)
+#   first_line_in_title_only  words from the first line must appear in the title
+#   exclude_if_title_has      papers whose title contains any of these words are dropped
+#   databases                 where to search (default: all six, openalex, pubmed, scopus,
+#                             semantic_scholar, europe_pmc and doaj)
+
+searches:
+
+
+  # --- F3: GLP-1 drugs on social media ---
+
+  glp1_on_social_media:
+    description: Studies of GLP-1 drugs on social media, including preprints and conference papers.
+    combine:
+      - [glp1_drug_class, glp1_generic_names, glp1_brand_names, glp1_lay_terms, glp1_more_names]
+      - [social_media, online_attention]
+    # No language filter: studies in any language are included.

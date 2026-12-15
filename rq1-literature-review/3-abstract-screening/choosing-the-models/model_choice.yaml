@@ -1,0 +1,39 @@
+# Name in the author's project: RQ1 - Literature review/3_abstract_screening/choosing_the_models/model_choice.yaml. Copied for the public repository on 15 Dec 2026; not run again after copying.
+# model_choice.yaml - settings of the test that chooses the screening models (model_choice.py).
+#
+# The test compares candidate models on GLP-1 papers whose relevance a strong reference model
+# (Claude Opus 5.5) has judged. Plan: Literature Review Plan v5.1.md, stage 3.
+
+topic: glp1_on_social_media     # the only topic of the thesis
+
+# Where the papers come from: the papers that pass the topic's title rule or miss it by one part
+# (2_clean_and_filter/<topic>_papers.csv, columns title_rule and near_miss). They go into one list,
+# shuffled with the seed below. The rest of the papers is almost never relevant and is not used.
+seed: 1
+
+# Texts: only open sources, in this order (the first with an abstract wins). The title comes from
+# our own records. A paper with no abstract there is read by the models from its title alone.
+text_sources: [openalex, pubmed]
+
+# The reference reader judges every paper twice (two passes, papers cut into different batches).
+# A paper is borderline if at least one pass left a criterion unclear (no pair of passes
+# gave a yes against a no).
+passes: 2
+batch_size: 40                  # papers per batch given to the reference reader
+
+# The test set: this many yes, this many no and this many borderline papers, taken in list
+# order; if the list holds fewer borderline papers than this, all three groups get that number.
+group_size: 50
+
+# The models compared (any Ollama model). On the rented card they download one at a time in this
+# order (small first so the answers start early; the 31b one second, while the card has the disk for
+# it); gemma4:e4b is last and, if the credits run out, can be run on the Mac.
+models: [qwen3.5:9b, gemma4:31b, gemma4:12b, ministral-3:14b, gpt-oss:20b, gemma4:e4b,   # round 1
+          qwen3.5:4b, ministral-3:3b, qwen3.6:27b, mistral-small3.2]                       # round 2 (same machine, run after round 1)
+
+# Left out of the pair ranking because they are too big and slow for the whole corpus (47,068 jobs):
+# gemma4:31b would take about 37 hours alone, qwen3.6:27b about 30 (the chosen pair about 8).
+too_big: [gemma4:31b, qwen3.6:27b]
+# Pairs whose weighted kappa is within this of the best are called tied (about three of the 150
+# papers moving one level).
+kappa_tie: 0.015

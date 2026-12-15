@@ -1,0 +1,34 @@
+box,number,source
+Records found,10675,1-search/glp1_on_social_media.csv (one count per database that returned the record)
+Records found: openalex,6904,1-search/glp1_on_social_media.csv
+Records found: semantic_scholar,2387,1-search/glp1_on_social_media.csv
+Records found: core,684,1-search/glp1_on_social_media.csv
+Records found: scopus,233,1-search/glp1_on_social_media.csv
+Records found: wos,170,1-search/glp1_on_social_media.csv
+Records found: pubmed,121,1-search/glp1_on_social_media.csv
+Records found: europe_pmc,117,1-search/glp1_on_social_media.csv
+Records found: doaj,59,1-search/glp1_on_social_media.csv
+Removed: duplicates,2412,found minus 2-clean-and-filter/counts.csv records
+Removed: not research papers,1964,2-clean-and-filter/glp1_on_social_media_removed.csv
+Removed: film-streaming pages,1508,"same file, reason 'spam title'"
+Removed: conference abstracts,63,same file
+Removed: retracted,13,same file
+Screened on title and abstract,6299,3-abstract-screening/results/counts.csv
+Included on the abstract (both models),162,same file
+In doubt,286,same file
+Excluded on the abstract (both models),5851,same file
+Excluded and audited by the author,50,same file
+Not retrieved,129,4-full-text-screening/3-screening/papers_in_doubt.csv
+Full texts read,157,same file
+Excluded on the full text,146,same file
+Included on the full text,11,same file
+Selected,173,4-full-text-screening/3-screening/selected_papers.csv
+Removed on reading,33,6-author-review/removed_papers.csv
+Removed on reading: another copy of a selected paper,15,same file
+Removed on reading: not a research paper,13,same file
+Removed on reading: outside the criteria,4,same file
+Removed on reading: not retrieved,1,same file
+Core,140,6-author-review/core_papers.csv
+Core papers with a full text,124,same file
+Reading set: reddit,26,5-describing-the-core/1-filling-the-form/reading_set_reddit.csv
+Reading set: google_trends,25,5-describing-the-core/1-filling-the-form/reading_set_google_trends.csv

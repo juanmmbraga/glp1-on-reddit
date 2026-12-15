@@ -1,0 +1,3 @@
+started,model,digest,ollama_version,options,think,servers,parallel,threads,machine,gpu,cpus,share,papers,to_screen,answered
+2026-11-06 21:56:26,gemma4:12b,c7597fc90b86aff6965317f37dd5465402284e26382d9b4bf2dfe3ef1491f4b6,0.40.15,"{""temperature"": 0, ""seed"": 1, ""num_ctx"": 16384, ""num_predict"": 600}",False,1,8,,mac_6nov,arm,10,,all,5,5
+2026-11-06 22:07:58,gpt-oss:20b,f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe,0.40.15,"{""temperature"": 0, ""seed"": 1, ""num_ctx"": 16384, ""num_predict"": 4000}",low,1,8,,mac_6nov,arm,10,,all,3,3

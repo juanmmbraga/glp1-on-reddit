@@ -1,0 +1,47 @@
+# Name in the author's project: RQ1 - Literature review/3_abstract_screening.yaml. Copied for the public repository on 15 Dec 2026; not run again after copying.
+# 3_abstract_screening.yaml - what the language models check (step 3, 3_abstract_screening.py).
+#
+# Each topic:
+#   description        the topic, in one line, as the models read it
+#   model_criteria     the criteria the models check one by one (met, not_met or unclear);
+#                      a paper is dropped only when one is clearly not met
+#   model_exclusions   examples of papers that don't fit
+#   model_screening    false to leave a topic out of the screening
+# Changing anything here changes the instructions, so every paper of the topic is screened
+# again on the next run (each answer is tied to the exact text the model read).
+
+topics:
+
+
+  glp1_on_social_media:
+    description: Studies of GLP-1 drugs on social media and in web searches.
+    model_criteria:
+      glp1_drugs: >-
+        GLP-1 drugs are a main subject of the paper, not a passing mention. They include
+        semaglutide, tirzepatide, liraglutide and newer agents such as retatrutide or CagriSema;
+        brands such as Ozempic, Wegovy, Mounjaro and Zepbound; and Portuguese names such as
+        semaglutida. Lay terms such as GLP-1s, weight-loss drugs, injections, jabs or canetas
+        emagrecedoras count only when the paper shows that it means GLP-1 drugs; if it names no
+        drug, answer unclear. Studies of the natural hormone GLP-1 do not count.
+      online_content: >-
+        The paper analyses social-media content (posts, comments or videos on platforms where
+        users post, such as Reddit, TikTok, Instagram, Facebook, X/Twitter, YouTube, and online
+        forums or communities) or web search data such as Google Trends. Either the paper itself
+        collects and analyses this content, or it is a literature review whose stated aim is to
+        synthesise studies that do. Other online sources do not count: news articles, websites,
+        drug review sites, pharmacy websites, online sellers and chatbot answers. Mentioning
+        social media as background does not count. Surveys, interviews and experiments do not
+        count, even if participants were recruited online, asked about social media or shown
+        posts.
+      research: >-
+        The paper reports research (an original study, research letter, conference abstract,
+        preprint or thesis) or reviews such studies. Commentaries, editorials, opinion pieces,
+        news, study protocols, peer-review reports and data deposits without findings do not
+        count.
+    model_exclusions:
+      - A clinical trial or cohort study of a GLP-1 drug that does not analyse online content.
+      - A survey, interview or experiment, even if participants were recruited online or shown social-media posts.
+      - A social-media study about obesity, diets or other medicines that does not focus on GLP-1 drugs.
+      - An analysis of news articles, websites, drug review sites, pharmacy websites, online sellers or chatbot answers.
+      - A pharmacovigilance study based only on FAERS or other reporting databases.
+      - A review of GLP-1 drugs whose evidence is clinical and which mentions social media only as background.

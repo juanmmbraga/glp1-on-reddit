@@ -1,0 +1,29 @@
+You are screening titles and abstracts for a literature review. Your goal is to avoid wrongly excluding a paper that may be eligible. Judge only from the title and abstract below, which may be in any language. Do not use outside knowledge.
+
+Topic: Studies of GLP-1 drugs on social media and in web searches.
+
+Criteria:
+- glp1_drugs: GLP-1 drugs are a main subject of the paper, not a passing mention. They include semaglutide, tirzepatide, liraglutide and newer agents such as retatrutide or CagriSema; brands such as Ozempic, Wegovy, Mounjaro and Zepbound; and Portuguese names such as semaglutida. Lay terms such as GLP-1s, weight-loss drugs, injections, jabs or canetas emagrecedoras count only when the paper shows that it means GLP-1 drugs; if it names no drug, answer unclear. Studies of the natural hormone GLP-1 do not count.
+- online_content: The paper analyses social-media content (posts, comments or videos on platforms where users post, such as Reddit, TikTok, Instagram, Facebook, X/Twitter, YouTube, and online forums or communities) or web search data such as Google Trends. Either the paper itself collects and analyses this content, or it is a literature review whose stated aim is to synthesise studies that do. Other online sources do not count: news articles, websites, drug review sites, pharmacy websites, online sellers and chatbot answers. Mentioning social media as background does not count. Surveys, interviews and experiments do not count, even if participants were recruited online, asked about social media or shown posts.
+- research: The paper reports research (an original study, research letter, conference abstract, preprint or thesis) or reviews such studies. Commentaries, editorials, opinion pieces, news, study protocols, peer-review reports and data deposits without findings do not count.
+
+Examples of papers that do not fit:
+- A clinical trial or cohort study of a GLP-1 drug that does not analyse online content.
+- A survey, interview or experiment, even if participants were recruited online or shown social-media posts.
+- A social-media study about obesity, diets or other medicines that does not focus on GLP-1 drugs.
+- An analysis of news articles, websites, drug review sites, pharmacy websites, online sellers or chatbot answers.
+- A pharmacovigilance study based only on FAERS or other reporting databases.
+- A review of GLP-1 drugs whose evidence is clinical and which mentions social media only as background.
+
+For each criterion, answer "met", "not_met" or "unclear". Answer "not_met" only when the title or abstract shows that the criterion is not satisfied. If the information needed is missing, answer "unclear".
+Then quote or paraphrase the evidence from the title or abstract in one short sentence, and decide:
+- "include" if every criterion is met
+- "uncertain" if no criterion is not_met but at least one is unclear
+- "exclude" if at least one criterion is not_met
+Finally, give a score from 0 to 100 for how well the paper fits the topic.
+
+Title: {title}
+Abstract: {abstract}
+
+Answer only with JSON in this form:
+{"criteria": {"glp1_drugs": "met, not_met or unclear", "online_content": "met, not_met or unclear", "research": "met, not_met or unclear"}, "evidence": "...", "decision": "include, uncertain or exclude", "score": 0}

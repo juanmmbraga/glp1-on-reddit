@@ -1,0 +1,42 @@
+# Name in the author's project: RQ1 - Literature review/2_clean_and_filter.yaml. Copied for the public repository on 15 Dec 2026; not run again after copying.
+# 2_clean_and_filter.yaml - from search results to research papers (step 2, 2_clean_and_filter.py).
+#
+#   topics       which searches make each topic, and its title rule
+#   not_papers   records that aren't research papers, removed from every topic
+#
+# Each topic:
+#   files                 the searches (1_search/) whose papers belong to this topic
+#   title                 one word from each line must appear in the title
+#   title_or_abstract     one word from each line must appear in the title or the abstract
+#   exclude_if_title_has  papers whose title contains any of these whole words fail the rule
+# The rules use the core words of the blocks of 1_search.yaml, with the same OR / AND rule as
+# the searches. They only mark papers (title_rule, near_miss); they don't remove any.
+# A topic without rules marks every paper as passing.
+
+topics:
+
+
+  glp1_on_social_media:
+    files: [glp1_on_social_media]
+    # The object of study must be online content, so the platform must be in the title.
+    # The drug may appear only in the abstract, since titles often use lay names.
+    title:
+      - [social_media, online_attention]
+    title_or_abstract:
+      - [glp1_drug_class, glp1_generic_names, glp1_brand_names, glp1_lay_terms, glp1_more_names]
+not_papers:
+  title_starts_with: [erratum, correction, reply, response to, comment on, letter,
+                      retracted, "[retracted]", retraction]
+  # Words that make a publication type a non-paper wherever they appear in it.
+  publication_types: [erratum, editorial, letter, comment, paratext, book-review, news, retraction]
+  # Conference abstracts: a one-page summary of a talk or poster, not a study (decided 9 Nov 2026).
+  # Whole values of publication_type only (case ignored): OpenAlex "conference-abstract", Web of Science
+  # "Abstract". "Meeting" is not a value any more (author's decision, 9 Nov 2026: it also types full
+  # papers of meetings and proceedings). Conference papers (full papers in proceedings) are kept. Supplement abstracts
+  # that a source types as "article" are not caught (a limit, Plan section 8).
+  publication_type_values: [conference-abstract, abstract]
+  # Scopus's short type codes, matched as whole codes only: editorial, letter, note, erratum.
+  publication_type_codes: ["ed", "le", "no", "er"]   # quoted: YAML would read no as false
+  # Spam pages (pirate-movie streaming) that some repositories store as records.
+  title_patterns: ['full ?movie', '123 ?movies', 'putlocker', 'watch .{0,80}(online|streaming|free)',
+                   'streaming .{0,40}free', 'free download']
